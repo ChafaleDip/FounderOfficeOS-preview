@@ -14,10 +14,7 @@ function PlaceholderScreen({ name }: { name: string }) {
   return (
     <View style={styles.placeholder}>
       <Text style={styles.placeholderTitle}>{name}</Text>
-      <Text style={styles.placeholderNote}>
-        This screen wasn't included in the zip your manager gave you — only Travel, Profile, Devices
-        and More were provided.
-      </Text>
+      <Text style={styles.placeholderNote}>Screen wasn't Included</Text>
     </View>
   );
 }
